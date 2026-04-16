@@ -1,0 +1,8 @@
+Giải pháp 1:
+- Ưu điểm: Không chiếm RAM server, vì dữ liệu nằm ở phía client
+- Nhược điểm: Người dùng có thể mở F12 sửa HTML, thay đổi dữ liệu
+
+Giải pháp 2:
+- Ưu điểm: Bảo mật hơn, người dùng không thể sửa dữ liệu trực tiếp bằng F12
+- Nhược điểm: Nếu nhiều người dùng nhập Bước 1 rồi bỏ đi, dữ liệu rác tồn tại trong Session
+-> nguy cơ phình RAM

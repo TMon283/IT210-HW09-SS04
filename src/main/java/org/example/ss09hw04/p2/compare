@@ -1,0 +1,8 @@
+Giải pháp 1:
+- Bảo mật: Thấp (người dùng sửa được bằng F12)
+- Độ phức tạp code: Đơn giản
+- Rủi ro RAM server: Không (dữ liệu nằm ở client)
+Giải pháp 2:
+- Bảo mật: Cao (dữ liệu nằm ở server)
+- Độ phức tạp code: Phức tạp hơn
+- Rủi ro RAM server: Có (nếu không dọn session -> phình RAM)
